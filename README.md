@@ -4,7 +4,10 @@ A tiny, self-contained brick-breaker game in a single HTML file.
 
 ## Play
 
-Open `paddle-pop.html` in any browser — no build step, no dependencies, no internet required.
+- **Online:** https://jwal2417-byte.github.io/paddle-pop/paddle-pop.html
+- **Locally:** open `paddle-pop.html` in any browser — no build step, no dependencies, no internet required.
+
+## Controls
 
 - Move the paddle with your mouse, finger, or the ← → keys
 - Press Space or click **Play** to start
